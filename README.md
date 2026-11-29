@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "There is a big difference between being centered and being self-centered." — Lolly Daskal
+> "Fortunate are those who take the first steps." — Paulo Coelho
 <!-- QUOTE_END -->
