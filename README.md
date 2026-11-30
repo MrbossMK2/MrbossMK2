@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Fortunate are those who take the first steps." — Paulo Coelho
+> "Happiness comes when you believe in what you are doing, know what you are doing, and love what you are doing." — Brian Tracy
 <!-- QUOTE_END -->
