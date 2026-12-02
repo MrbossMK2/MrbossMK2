@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "I admire those who do good and expect nothing in return." — Roy T. Bennett
+> "The less you try to impress, the more peaceful you can be." — Maxime Lagace
 <!-- QUOTE_END -->
