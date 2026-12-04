@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "The less you try to impress, the more peaceful you can be." — Maxime Lagace
+> "Only the educated are free." — Epictetus
 <!-- QUOTE_END -->
