@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Only the educated are free." — Epictetus
+> "Life is about choice. You can choose to be a victim or anything else you like to be." — Celestine Chua
 <!-- QUOTE_END -->
