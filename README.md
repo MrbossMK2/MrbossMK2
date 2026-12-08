@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Life is about choice. You can choose to be a victim or anything else you like to be." — Celestine Chua
+> "Genius is the ability to act rightly without precedent - the power to do the right thing the first time." — Elbert Hubbard
 <!-- QUOTE_END -->
