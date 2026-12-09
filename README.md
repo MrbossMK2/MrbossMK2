@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Genius is the ability to act rightly without precedent - the power to do the right thing the first time." — Elbert Hubbard
+> "Walking with a friend in the dark is better than walking alone in the light." — Helen Keller
 <!-- QUOTE_END -->
