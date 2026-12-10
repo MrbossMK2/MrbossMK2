@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Walking with a friend in the dark is better than walking alone in the light." — Helen Keller
+> "Do one thing every day that scares you." — Eleanor Roosevelt
 <!-- QUOTE_END -->
