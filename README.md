@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Do one thing every day that scares you." — Eleanor Roosevelt
+> "Art, like morality, consists of drawing the line somewhere." — Gilbert Chesterton
 <!-- QUOTE_END -->
