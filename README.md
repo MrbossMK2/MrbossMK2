@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Art, like morality, consists of drawing the line somewhere." — Gilbert Chesterton
+> "Life is trying things to see if they work." — Ray Bradbury
 <!-- QUOTE_END -->
