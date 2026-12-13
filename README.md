@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Life is trying things to see if they work." — Ray Bradbury
+> "If you put water into a cup, it becomes the cup." — Bruce Lee
 <!-- QUOTE_END -->
