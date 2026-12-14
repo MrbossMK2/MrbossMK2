@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "If you put water into a cup, it becomes the cup." — Bruce Lee
+> "There are no uninteresting things, only uninterested people." — Gilbert Chesterton
 <!-- QUOTE_END -->
