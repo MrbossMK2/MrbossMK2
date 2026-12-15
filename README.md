@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "There are no uninteresting things, only uninterested people." — Gilbert Chesterton
+> "No man is happy unless he believes he is." — Publilius Syrus
 <!-- QUOTE_END -->
