@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "No man is happy unless he believes he is." — Publilius Syrus
+> "We must cultivate our garden." — Voltaire
 <!-- QUOTE_END -->
