@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "We must cultivate our garden." — Voltaire
+> "A person is only by the thoughts that he chooses." — James Allen
 <!-- QUOTE_END -->
