@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "A person is only by the thoughts that he chooses." — James Allen
+> "To be truly positive in the eyes of some, you have to risk appearing negative in the eyes of others." — Criss Jami
 <!-- QUOTE_END -->
