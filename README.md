@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "To be truly positive in the eyes of some, you have to risk appearing negative in the eyes of others." — Criss Jami
+> "All human beings can alter their lives by altering their attitudes." — Andrew Carnegie
 <!-- QUOTE_END -->
