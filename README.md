@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "All human beings can alter their lives by altering their attitudes." — Andrew Carnegie
+> "Adventure is not outside man; it is within." — George Eliot
 <!-- QUOTE_END -->
