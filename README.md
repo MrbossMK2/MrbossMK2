@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Adventure is not outside man; it is within." — George Eliot
+> "All that a man achieves and all that he fails to achieve is the direct result of his own thoughts." — James Allen
 <!-- QUOTE_END -->
