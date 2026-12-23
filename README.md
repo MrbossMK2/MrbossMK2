@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "All that a man achieves and all that he fails to achieve is the direct result of his own thoughts." — James Allen
+> "Silence is a source of great strength." — Lao Tzu
 <!-- QUOTE_END -->
