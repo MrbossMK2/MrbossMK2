@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Silence is a source of great strength." — Lao Tzu
+> "Do your duty and a little more and the future will take care of itself." — Andrew Carnegie
 <!-- QUOTE_END -->
