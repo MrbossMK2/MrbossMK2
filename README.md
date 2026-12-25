@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Do your duty and a little more and the future will take care of itself." — Andrew Carnegie
+> "I admire those who do good and expect nothing in return." — Roy T. Bennett
 <!-- QUOTE_END -->
