@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "I admire those who do good and expect nothing in return." — Roy T. Bennett
+> "A man who dares to waste one hour of time has not discovered the value of life." — Charles Darwin
 <!-- QUOTE_END -->
