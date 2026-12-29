@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "A man who dares to waste one hour of time has not discovered the value of life." — Charles Darwin
+> "Everyone wants to go to Heaven, but no one wants to die." — Robert Kiyosaki
 <!-- QUOTE_END -->
