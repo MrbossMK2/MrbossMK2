@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Everyone wants to go to Heaven, but no one wants to die." — Robert Kiyosaki
+> "The chief cause of failure and unhappiness is trading what you want most for what you want right now." — Zig Ziglar
 <!-- QUOTE_END -->
