@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "The chief cause of failure and unhappiness is trading what you want most for what you want right now." — Zig Ziglar
+> "In all human affairs there are efforts, and there are results, and the strength of the effort is the measure of the result." — James Allen
 <!-- QUOTE_END -->
