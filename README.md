@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "In all human affairs there are efforts, and there are results, and the strength of the effort is the measure of the result." — James Allen
+> "Everything starts with a dream. A particle of our imagination that teases us of what the future could be like, as long as we fight for it." — Gurbaksh Chahal
 <!-- QUOTE_END -->
